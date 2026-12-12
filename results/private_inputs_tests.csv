@@ -1,0 +1,31 @@
+budget,group,reference,comparator,n_projects,mean_delta_auc,median_delta_auc,wins,ties,losses,wilcoxon_p,cliffs_delta,paired_dominance,holm_p,holm_family,holm_family_size
+n15,all19,Full,No-Private,19,0.0055696571302341685,0.0036811004552940174,12,0,7,0.09551239013671875,0.04709141274238227,0.2631578947368421,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,all19,Full,Control-1A (RowSpace-Proj),19,0.000503032537167582,0.0,3,10,6,0.7670968684102772,-0.008310249307479225,-0.15789473684210525,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,all19,Full,Control-1B (Lifted-Aligned),19,0.004918817473402942,0.0013333333333334085,13,0,6,0.01082611083984375,0.07479224376731301,0.3684210526315789,0.31395721435546875,step1_30_primary_and_subgroup_auc_tests,30
+n15,P2A,Full,No-Private,5,-0.005917487954572187,-0.007563025210084118,1,0,4,0.1875,-0.2,-0.6,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,P2A,Full,Control-1A (RowSpace-Proj),5,-0.0020997478763115974,-0.00020074696545269166,1,0,4,0.4375,-0.2,-0.6,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,P2A,Full,Control-1B (Lifted-Aligned),5,0.006872465784891313,0.0057848655409630245,4,0,1,0.1875,0.2,0.6,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,P2J,Full,No-Private,4,0.01923039195269194,0.020632997045690216,4,0,0,0.125,1.0,1.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,P2J,Full,Control-1A (RowSpace-Proj),4,0.005014089396935512,0.0037915571520769076,2,0,2,0.625,0.125,0.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,P2J,Full,Control-1B (Lifted-Aligned),4,0.014339739511967847,0.013053647919656297,4,0,0,0.125,0.625,1.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,compressed9,Full,No-Private,9,0.005259347559767424,0.004398069471823862,5,0,4,0.359375,0.18518518518518517,0.1111111111111111,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,compressed9,Full,Control-1A (RowSpace-Proj),9,0.0010619575784648954,-0.00020074696545269166,3,0,6,0.8203125,-0.037037037037037035,-0.3333333333333333,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,compressed9,Full,Control-1B (Lifted-Aligned),9,0.01019125410803644,0.01097035392451351,8,0,1,0.01171875,0.2839506172839506,0.7777777777777778,0.328125,step1_30_primary_and_subgroup_auc_tests,30
+n15,A2P,Full,No-Private,10,0.005848935743654238,0.0033339791404307095,7,0,3,0.10546875,0.04,0.4,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,A2P,Full,Control-1A (RowSpace-Proj),10,0.0,0.0,0,10,0,1.0,0.0,0.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+n15,A2P,Full,Control-1B (Lifted-Aligned),10,0.00017362450223279424,6.633842689945935e-05,5,0,5,0.556640625,0.0,0.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,all19,Full,No-Private,19,0.010482466293887792,0.0030018761726077203,12,0,7,0.09551239013671875,0.07479224376731301,0.2631578947368421,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,all19,Full,Control-1A (RowSpace-Proj),19,0.0014690713587776423,0.0,6,10,3,0.1386406338132186,0.008310249307479225,0.15789473684210525,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,all19,Full,Control-1B (Lifted-Aligned),19,0.005100145629088747,0.0007168458781360298,11,0,8,0.060207366943359375,0.05263157894736842,0.15789473684210525,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,P2A,Full,No-Private,5,0.010256576580786958,0.0030018761726077203,4,0,1,0.3125,0.12,0.6,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,P2A,Full,Control-1A (RowSpace-Proj),5,0.001233674503568194,0.002667493796525977,3,0,2,0.625,0.04,0.2,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,P2A,Full,Control-1B (Lifted-Aligned),5,0.009847300328007647,0.008544402751719637,5,0,0,0.0625,0.28,1.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,P2J,Full,No-Private,4,0.03852973289507178,0.04011690376999533,4,0,0,0.125,1.0,1.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,P2J,Full,Control-1A (RowSpace-Proj),4,0.005435995824733558,0.005196819412336684,3,0,1,0.25,0.125,0.5,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,P2J,Full,Control-1B (Lifted-Aligned),4,0.01482883632797144,0.011910995723243223,4,0,0,0.125,0.375,1.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,compressed9,Full,No-Private,9,0.022822423831580212,0.01579310344827589,8,0,1,0.01953125,0.35802469135802467,0.7777777777777778,0.52734375,step1_30_primary_and_subgroup_auc_tests,30
+5,compressed9,Full,Control-1A (RowSpace-Proj),9,0.003101372868530578,0.0047586206896552685,6,0,3,0.1640625,0.037037037037037035,0.3333333333333333,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,compressed9,Full,Control-1B (Lifted-Aligned),9,0.012061316327991555,0.008544402751719637,9,0,0,0.00390625,0.20987654320987653,1.0,0.1171875,step1_30_primary_and_subgroup_auc_tests,30
+5,A2P,Full,No-Private,10,-0.0006234954900353861,-0.0043243002846301,4,0,6,0.845703125,-0.06,-0.2,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,A2P,Full,Control-1A (RowSpace-Proj),10,0.0,0.0,0,10,0,1.0,0.0,0.0,1.0,step1_30_primary_and_subgroup_auc_tests,30
+5,A2P,Full,Control-1B (Lifted-Aligned),10,-0.0011649079999237811,-0.0007984625668449596,2,0,8,0.037109375,-0.06,-0.6,0.96484375,step1_30_primary_and_subgroup_auc_tests,30

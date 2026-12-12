@@ -1,0 +1,6 @@
+method,n0,single_n15,covering_n15,single_5,covering_5
+DB-CAA,0.7006,0.7200,0.7237,0.7322,0.7348
+Target-LR,N/A,0.6407,0.6584,0.6797,0.6848
+Target-MLP,N/A,,0.6837,,0.6971
+Semi-HDP,N/A,0.6917,0.6908,0.6973,0.6997
+Self-training,N/A,0.6675,0.6826,0.7090,0.7120

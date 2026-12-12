@@ -1,11 +1,11 @@
 """DB-CAA model experiments. Python 3.11, CPU.
 
-Install: python -m pip install numpy scipy scikit-learn torch
-Smoke test: python run_experiments.py --demo
-Example: python run_experiments.py --data data --direction P2A --target EQ --protocol inductive
-Full grid: python run_experiments.py --data data --budget n15 5 n0 --seeds 0 1 2 3 4
+Install: python -m pip install -r requirements.txt
+Smoke test: python src/run_experiments.py --demo
+Example: python src/run_experiments.py --data data/paper19 --direction P2A --target EQ --protocol inductive
+Full grid: python src/run_experiments.py --data data/paper19 --budget n15 5 n0 --seeds 0 1 2 3 4
 
-Provide cleaned metric data under data/<family>/<project>.npz with arrays
+Provide cleaned metric data under data/paper19/<family>/<project>.npz with arrays
 X (numeric samples x metrics) and y (binary labels, 1 = defective). Use the
 same column order within each family. Keep the cleaned module order unchanged
 when comparing split indices. No benchmark data are bundled. Each output line

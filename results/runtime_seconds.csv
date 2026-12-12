@@ -1,0 +1,4 @@
+direction,targets,alignment,training,inference,total
+PROMISE to AEEEM,5,33.746,3.383,0.0019,37.130
+AEEEM to PROMISE,10,12.280,3.477,0.0016,15.759
+PROMISE to JIRA,4,47.915,3.429,0.0026,51.346
